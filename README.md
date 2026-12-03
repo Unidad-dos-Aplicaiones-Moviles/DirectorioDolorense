@@ -1,32 +1,73 @@
-Directorio Dolorense 🍦🏪
+# Directorio Dolorense
 
-![hoja 1](./img/hoja%201.png)
-![hoja 2](./img/hoja%202.png)
-![hoja 3](./img/hoja%203.png)
-![hoja 4](./img/hoja%204.png)
-![hoja 5](./img/hoja%205.png)
-![hoja 6](./img/hoja%206.png)
-![hoja 7](./img/hoja%207.png)
-![hoja 8](./img/hoja%208.png)
-![hoja 9](./img/hoja%209.png)
-![hoja 10](./img/hoja%2010.png)
-![hoja 11](./img/hoja%2011.png)
-![hoja 12](./img/hoja%2012.png)
-![hoja 13](./img/hoja%2013.png)
-![hoja 14](./img/hoja%2014.png)
-![hoja 15](./img/hoja%2015.png)
-![hoja 16](./img/hoja%2016.png)
-![hoja 17](./img/hoja%2017.png)
-![hoja 18](./img/hoja%2018.png)
-![hoja 19](./img/hoja%2019.png)
-![hoja 20](./img/hoja%2020.png)
-![hoja 21](./img/hoja%2021.png)
-![hoja 22](./img/hoja%2022.png)
-![hoja 23](./img/hoja%2023.png)
-![hoja 24](./img/hoja%2024.png)
-![hoja 25](./img/hoja%2025.png)
-![hoja 26](./img/hoja%2026.png)
-![hoja 27](./img/hoja%2027.png)
-![hoja 28](./img/hoja%2028.png)
-![hoja 29](./img/hoja%2029.png)
-![hoja 30](./img/hoja%2030.png)
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**📷** — `api/server.js`
+
+![📷 api/server.js](./img/01_captura_server.png)
+
+**🔴 Rojo** — `test/negocio_test.dart`
+
+![🔴 Rojo test/negocio_test.dart](./img/02_rojo_negocio_test.png)
+
+**🟢 Verde** — `lib/dominio/negocio.dart`
+
+![🟢 Verde lib/dominio/negocio.dart](./img/03_verde_negocio.png)
+
+**🟢 Verde** — `lib/dominio/excepciones.dart`
+
+![🟢 Verde lib/dominio/excepciones.dart](./img/04_verde_excepciones.png)
+
+**🔴 Rojo** — `test/negocios_api_test.dart`
+
+![🔴 Rojo test/negocios_api_test.dart](./img/05_rojo_negocios_api_test.png)
+
+**🟢 Verde** — `lib/datos/negocios_api.dart`
+
+![🟢 Verde lib/datos/negocios_api.dart](./img/06_verde_negocios_api.png)
+
+**🟢 Verde** — `lib/datos/negocios_api.dart`
+
+![🟢 Verde lib/datos/negocios_api.dart](./img/07_verde_negocios_api.png)
+
+**🟢 Verde** — `lib/datos/negocios_api.dart`
+
+![🟢 Verde lib/datos/negocios_api.dart](./img/08_verde_negocios_api.png)
+
+**🟢 Verde** — `lib/datos/config_api.dart`
+
+![🟢 Verde lib/datos/config_api.dart](./img/09_verde_config_api.png)
+
+**🟢 Verde** — `android/app/src/main/AndroidManifest.xml`
+
+![🟢 Verde android/app/src/main/AndroidManifest.xml](./img/10_verde_AndroidManifest.png)
+
+**🟢 Verde** — `android/app/src/main/AndroidManifest.xml`
+
+![🟢 Verde android/app/src/main/AndroidManifest.xml](./img/11_verde_AndroidManifest.png)
+
+**🔴 Rojo** — `test/viewmodel_test.dart`
+
+![🔴 Rojo test/viewmodel_test.dart](./img/12_rojo_viewmodel_test.png)
+
+**🟢 Verde** — `lib/presentacion/negocios_viewmodel.dart`
+
+![🟢 Verde lib/presentacion/negocios_viewmodel.dart](./img/13_verde_negocios_viewmodel.png)
+
+**🟢 Verde** — `lib/presentacion/pantalla_negocios.dart`
+
+![🟢 Verde lib/presentacion/pantalla_negocios.dart](./img/14_verde_pantalla_negocios.png)
+
+**🟢 Verde** — `lib/main.dart`
+
+![🟢 Verde lib/main.dart](./img/15_verde_main.png)
+
+### 10. Terminal 1: dentro de api/, ejecuta node server.js.
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/16_captura_main.png)
